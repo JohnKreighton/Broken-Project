@@ -1,0 +1,12 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "minecraft:emoji/local-chat.png",
+            "height": 9, "ascent": 8,
+            "chars": ["\uA954"]
+        }
+		
+		
+    ]
+}
