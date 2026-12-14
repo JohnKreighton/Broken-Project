@@ -1,0 +1,22 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "brokenproject:emoji/dirt.png",
+      "height": 23, "ascent": 15,
+      "chars": ["\uA956"]
+    },
+    {
+      "type": "bitmap",
+      "file": "brokenproject:emoji/empty_texture.png",
+      "height": 10, "ascent": 10,
+      "chars": ["\uA955"]
+    },
+    {
+      "type": "bitmap",
+      "file": "brokenproject:emoji/local-chat.png",
+      "height": 9, "ascent": 8,
+      "chars": ["\uA954"]
+    }
+ ]
+}
